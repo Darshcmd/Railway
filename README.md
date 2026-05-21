@@ -511,9 +511,6 @@ if frame_count % 3 == 0:  # Process every 3rd frame
 - Integrated person tracking for safety
 - Edge device deployment capabilities
 - Automated alerting system for maintenance
-
-**Inventors**: [Your Name/Team]
-
 ---
 
 ## 📝 License
