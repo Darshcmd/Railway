@@ -1,0 +1,20 @@
+# Crack Detection Module - Requirements
+# Railway Infrastructure Monitoring System
+# Python 3.8+
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+numpy>=1.21.0
+
+# Inference and API
+inference-sdk>=0.18.0
+roboflow>=1.0.0
+
+# Utilities
+Pillow>=9.0.0
+requests>=2.28.0
+
+# Development (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
