@@ -5,7 +5,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Project Architecture](#project-architecture)
@@ -25,7 +25,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 This project is an innovative railway infrastructure monitoring system that combines:
 
@@ -36,15 +36,15 @@ This project is an innovative railway infrastructure monitoring system that comb
 
 ### Key Capabilities
 
-✅ Real-time person tracking from webcam feeds  
-✅ Railway crack detection in images and videos  
-✅ Automatic alert generation on crack detection  
-✅ Video output with annotated detections  
-✅ High-speed processing pipeline  
+- Real-time person tracking from webcam feeds  
+- Railway crack detection in images and videos  
+- Automatic alert generation on crack detection  
+- Video output with annotated detections  
+- High-speed processing pipeline  
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```mermaid
 graph TB
@@ -87,26 +87,26 @@ graph TB
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description | Module | Status |
 |---------|-------------|--------|--------|
-| **Real-Time Tracking** | Track people on railway tracks in real-time | Object Detection | ✅ |
-| **Crack Detection** | Detect railway cracks using image segmentation | Crack Detection | ✅ |
-| **Video Processing** | Process video files frame-by-frame | Both | ✅ |
-| **Image Detection** | Single image crack detection | Crack Detection | ✅ |
+| **Real-Time Tracking** | Track people on railway tracks in real-time | Object Detection | - |
+| **Crack Detection** | Detect railway cracks using image segmentation | Crack Detection | - |
+| **Video Processing** | Process video files frame-by-frame | Both | - |
+| **Image Detection** | Single image crack detection | Crack Detection | - |
 | **Multi-Class Detection** | Detect multiple object classes | Object Detection | ⚡ |
-| **Confidence Filtering** | Adjustable confidence thresholds | Both | ✅ |
-| **Annotation Export** | Save annotated outputs | Both | ✅ |
+| **Confidence Filtering** | Adjustable confidence thresholds | Both | - |
+| **Annotation Export** | Save annotated outputs | Both | - |
 | **Alert Generation** | Real-time alerts for safety | Both | 🔄 |
-| **API Integration** | RoboFlow serverless API | Crack Detection | ✅ |
-| **Base64 Encoding** | Efficient image transmission | Crack Detection | ✅ |
+| **API Integration** | RoboFlow serverless API | Crack Detection | - |
+| **Base64 Encoding** | Efficient image transmission | Crack Detection | - |
 
-**Status Legend**: ✅ Production Ready | 🔄 In Development | ⚡ Planned
+**Status Legend**: - Production Ready | 🔄 In Development | ⚡ Planned
 
 ---
 
-## 📦 Modules
+## Modules
 
 ### 1. Object Detection Module
 **Purpose**: Real-time person tracking on railway tracks using YOLOv8  
@@ -128,7 +128,7 @@ graph TB
 
 ---
 
-## 🔧 Technology Stack
+## Technology Stack
 
 ```mermaid
 graph LR
@@ -168,7 +168,7 @@ graph LR
 
 ---
 
-## 📥 Installation
+## Installation
 
 ### Prerequisites
 
@@ -226,7 +226,7 @@ VIDEO_OUTPUT_PATH=./videos/output.mp4
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Object Detection (Person Tracking)
 
@@ -285,7 +285,7 @@ object-detection-using-webcam/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Object Detection Settings
 
@@ -320,7 +320,7 @@ confidence_threshold = 0.3  # Minimum confidence for detections
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### Scenario 1: Real-Time Person Tracking
 
@@ -371,7 +371,7 @@ python train_crack.py
 
 ---
 
-## 🔌 API Integration
+## API Integration
 
 ### RoboFlow Crack Detection API
 
@@ -432,7 +432,7 @@ python train_crack.py
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Test Object Detection
 
@@ -441,7 +441,7 @@ cd object_detection
 python -c "
 from ultralytics import YOLO
 model = YOLO('yolov8n.pt')
-print('✅ Model loaded successfully')
+print('- Model loaded successfully')
 "
 ```
 
@@ -455,13 +455,13 @@ client = InferenceHTTPClient(
     api_url='https://serverless.roboflow.com',
     api_key='YOUR_API_KEY'
 )
-print('✅ API connection successful')
+print('- API connection successful')
 "
 ```
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 | Issue | Solution |
 |-------|----------|
@@ -473,7 +473,7 @@ print('✅ API connection successful')
 
 ---
 
-## 📈 Performance Optimization
+## Performance Optimization
 
 ### For Real-Time Processing
 
@@ -501,7 +501,7 @@ if frame_count % 3 == 0:  # Process every 3rd frame
 
 ---
 
-## 🔐 Patent Details
+## Patent Details
 
 **Patent Application**: Railway Crack and Object Type Detection using Multiple Sensors and AI
 
@@ -513,7 +513,7 @@ if frame_count % 3 == 0:  # Process every 3rd frame
 - Automated alerting system for maintenance
 ---
 
-## 📝 License
+## License
 
 This project is part of a patent application. Unauthorized reproduction or distribution is prohibited.
 
@@ -521,7 +521,7 @@ For licensing inquiries, please contact: [contact@email.com]
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 ### Code Style
 
@@ -547,7 +547,7 @@ For licensing inquiries, please contact: [contact@email.com]
 
 ---
 
-## 📞 Support
+## Support
 
 For questions and support:
 
@@ -557,7 +557,7 @@ For questions and support:
 
 ---
 
-## 🔄 Version History
+## Version History
 
 | Version | Date | Changes |
 |---------|------|---------|
@@ -567,7 +567,7 @@ For questions and support:
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - YOLOv8 by Ultralytics
 - RoboFlow for Crack Detection API
@@ -577,5 +577,5 @@ For questions and support:
 ---
 
 **Last Updated**: May 21, 2026  
-**Status**: ✅ Production Ready  
-**Maintained By**: Development Team
+**Status**: Production Ready  
+**Maintained By**: DARSH SONI
