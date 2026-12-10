@@ -1,3 +1,4 @@
+import os
 import cv2
 import numpy as np
 import base64
@@ -5,7 +6,7 @@ from inference_sdk import InferenceHTTPClient
 
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="HxhFyLyhDVIuHwBqeuSq"
+    api_key=os.environ["ROBOFLOW_API_KEY"]
 )
 
 # ── Change this to your video file path ──────────────────────
@@ -93,7 +94,7 @@ while True:
             b64 = frame_to_base64(frame)
 
             result = client.run_workflow(
-                workspace_name="mridul-jf1qs",
+                workspace_name=os.environ["ROBOFLOW_WORKSPACE"],
                 workflow_id="general-segmentation-api-4",
                 images={"image": f"data:image/jpeg;base64,{b64}"},
                 parameters={"classes": "crack"},

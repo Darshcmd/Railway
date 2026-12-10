@@ -215,8 +215,8 @@ Create a `.env` file in the root directory:
 
 ```env
 # RoboFlow Configuration
-ROBOFLOW_API_KEY=HxhFyLyhDVIuHwBqeuSq
-ROBOFLOW_WORKSPACE=mridul-jf1qs
+ROBOFLOW_API_KEY=your_roboflow_api_key
+ROBOFLOW_WORKSPACE=your-workspace-id
 ROBOFLOW_WORKFLOW_ID=general-segmentation-api-4
 
 # Optional: Video paths
@@ -381,7 +381,7 @@ python train_crack.py
 
 | Parameter | Value | Description |
 |-----------|-------|-------------|
-| `workspace_name` | mridul-jf1qs | Workspace identifier |
+| `workspace_name` | your-workspace-id | Workspace identifier |
 | `workflow_id` | general-segmentation-api-4 | Crack detection workflow |
 | `classes` | crack | Target detection class |
 | `use_cache` | false | Disable caching for real-time updates |

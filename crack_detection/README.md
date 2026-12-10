@@ -128,7 +128,7 @@ pip install opencv-python inference-sdk numpy
 # Visit: https://roboflow.com/
 
 # Add to your script or environment
-export ROBOFLOW_API_KEY="HxhFyLyhDVIuHwBqeuSq"
+export ROBOFLOW_API_KEY="your_roboflow_api_key"
 ```
 
 ### Step 4: Verify Installation
@@ -196,8 +196,8 @@ FRAME_SAMPLE_RATE = 3  # Process every 3rd frame
 | Setting | Value | Description |
 |---------|-------|-------------|
 | **API URL** | `https://serverless.roboflow.com` | RoboFlow serverless endpoint |
-| **API Key** | `HxhFyLyhDVIuHwBqeuSq` | Your workspace API key |
-| **Workspace** | `mridul-jf1qs` | Workspace ID |
+| **API Key** | `your_roboflow_api_key` | Your workspace API key |
+| **Workspace** | `your-workspace-id` | Workspace ID |
 | **Workflow ID** | `general-segmentation-api-4` | Crack detection workflow |
 | **Target Class** | `crack` | Detection class |
 | **Use Cache** | `False` | Disable caching for real-time |
@@ -208,7 +208,7 @@ FRAME_SAMPLE_RATE = 3  # Process every 3rd frame
 # ── RoboFlow Configuration ─────────────────────────────────
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="HxhFyLyhDVIuHwBqeuSq"
+    api_key="your_roboflow_api_key"
 )
 
 # ── Input/Output Paths ─────────────────────────────────────
@@ -260,7 +260,7 @@ client = InferenceHTTPClient(
 
 # Run workflow on image
 result = client.run_workflow(
-    workspace_name="mridul-jf1qs",      # Workspace ID
+    workspace_name="your-workspace-id",      # Workspace ID
     workflow_id="general-segmentation-api-4",  # Workflow ID
     images={"image": image_path},       # Image input
     parameters={"classes": "crack"},    # Detection parameters

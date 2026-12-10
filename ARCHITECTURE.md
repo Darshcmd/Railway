@@ -203,7 +203,7 @@ Input: Image File or Video
    │  └─ Convert to Base64
    │
    ├─ API Call (RoboFlow)
-   │  ├─ Workspace: mridul-jf1qs
+   │  ├─ Workspace: your-workspace-id
    │  ├─ Workflow: general-segmentation-api-4
    │  └─ Class: crack
    │
@@ -346,8 +346,8 @@ results[0]
 
 ```bash
 # .env file (optional)
-ROBOFLOW_API_KEY=HxhFyLyhDVIuHwBqeuSq
-ROBOFLOW_WORKSPACE=mridul-jf1qs
+ROBOFLOW_API_KEY=your_roboflow_api_key
+ROBOFLOW_WORKSPACE=your-workspace-id
 ROBOFLOW_WORKFLOW_ID=general-segmentation-api-4
 YOLO_MODEL=yolov8n.pt
 CONFIDENCE_THRESHOLD=0.5

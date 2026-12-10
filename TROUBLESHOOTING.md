@@ -339,7 +339,7 @@ Invalid API key
 **Solution**:
 ```bash
 # Verify API key format
-# Should be: HxhFyLyhDVIuHwBqeuSq (example)
+# Should be: your_roboflow_api_key (example)
 
 # Get new API key from RoboFlow
 # 1. Visit https://roboflow.com/

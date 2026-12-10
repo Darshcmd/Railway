@@ -1,3 +1,4 @@
+import os
 import cv2
 import numpy as np
 from inference_sdk import InferenceHTTPClient
@@ -5,7 +6,7 @@ from inference_sdk import InferenceHTTPClient
 # 1. Connect
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="HxhFyLyhDVIuHwBqeuSq"
+    api_key=os.environ["ROBOFLOW_API_KEY"]
 )
 
 image_path = r"C:\Work_place\projects\train\images.jpg"
@@ -17,7 +18,7 @@ if img is None:
 
 # 2. Run workflow
 result = client.run_workflow(
-    workspace_name="mridul-jf1qs",
+    workspace_name=os.environ["ROBOFLOW_WORKSPACE"],
     workflow_id="general-segmentation-api-4",
     images={"image": image_path},
     parameters={"classes": "crack"},
