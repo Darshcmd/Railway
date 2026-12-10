@@ -197,7 +197,7 @@ FRAME_SAMPLE_RATE = 3  # Process every 3rd frame
 |---------|-------|-------------|
 | **API URL** | `https://serverless.roboflow.com` | RoboFlow serverless endpoint |
 | **API Key** | `your_roboflow_api_key` | Your workspace API key |
-| **Workspace** | `mridul-jf1qs` | Workspace ID |
+| **Workspace** | `your-workspace-id` | Workspace ID |
 | **Workflow ID** | `general-segmentation-api-4` | Crack detection workflow |
 | **Target Class** | `crack` | Detection class |
 | **Use Cache** | `False` | Disable caching for real-time |
@@ -260,7 +260,7 @@ client = InferenceHTTPClient(
 
 # Run workflow on image
 result = client.run_workflow(
-    workspace_name="mridul-jf1qs",      # Workspace ID
+    workspace_name="your-workspace-id",      # Workspace ID
     workflow_id="general-segmentation-api-4",  # Workflow ID
     images={"image": image_path},       # Image input
     parameters={"classes": "crack"},    # Detection parameters

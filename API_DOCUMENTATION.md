@@ -184,7 +184,7 @@ client = InferenceHTTPClient(
 
 ```python
 result = client.run_workflow(
-    workspace_name="mridul-jf1qs",        # Workspace ID
+    workspace_name="your-workspace-id",        # Workspace ID
     workflow_id="general-segmentation-api-4",  # Workflow ID
     images={
         "image": "path/to/image.jpg"      # Image path or URL
@@ -550,7 +550,7 @@ img = cv2.imread('railway.jpg')
 
 # Run inference
 result = client.run_workflow(
-    workspace_name="mridul-jf1qs",
+    workspace_name="your-workspace-id",
     workflow_id="general-segmentation-api-4",
     images={"image": 'railway.jpg'},
     parameters={"classes": "crack"},

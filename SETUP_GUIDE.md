@@ -442,7 +442,7 @@ Create `.env` file in project root:
 ```bash
 # .env (do NOT commit to git)
 ROBOFLOW_API_KEY=your_roboflow_api_key
-ROBOFLOW_WORKSPACE=mridul-jf1qs
+ROBOFLOW_WORKSPACE=your-workspace-id
 ROBOFLOW_WORKFLOW_ID=general-segmentation-api-4
 ```
 
