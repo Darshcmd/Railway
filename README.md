@@ -369,6 +369,10 @@ python train_crack.py
 # - Saved to: specified output path
 ```
 
+![Strip chart of twelve video frames. Frames 3, 6, 9 and 12 go to the API. Frames 1 and 2 have no outline, frames 3 to 5 carry the outline from frame 3, and because the call at frame 9 fails, frames 6 to 11 all carry the outline from frame 6. The age of the outline climbs to 5 frames before frame 12 resets it.](docs/images/frame-sampling.png)
+
+*`train_crack.py` asks the API about every third frame and redraws the last answer on the frames between, so a moving crack slides out from under its outline until the next call succeeds. The rail, the crack's movement and the failed call are schematic; the timing follows the loop in the script.*
+
 ---
 
 ## API Integration
@@ -404,6 +408,10 @@ python train_crack.py
   ]
 }
 ```
+
+![Two drawings of the same crack in image pixels. With points, the script fills the polygon red at 35 percent, borders it, and starts the label at the mean of the points, 155, 100. With only x, y, width and height, it draws an unfilled box centred on x, y and starts the label 10 pixels above it.](docs/images/prediction-drawing.png)
+
+*How one prediction becomes a mark on the picture, using the example responses in this README and in `ARCHITECTURE.md`. The rail and crack behind the marks are schematic, and 0.92 is the example value, not a measured result.*
 
 ---
 
